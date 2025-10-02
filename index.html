@@ -1,0 +1,61 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>La Esquina del Sabor - Pedido</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>La Esquina del Sabor</h1>
+    <form id="pedidoForm">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required>
+
+      <label for="direccion">Dirección:</label>
+      <input type="text" id="direccion" required>
+
+      <label for="telefono">Teléfono:</label>
+      <input type="text" id="telefono" required>
+
+      <label for="producto">Producto:</label>
+      <select id="producto" required>
+        <option value="">-- Selecciona --</option>
+        <option value="Broaster - Pierna">Broaster - Pierna</option>
+        <option value="Broaster - Pecho">Broaster - Pecho</option>
+        <option value="Broaster - Encuentro">Broaster - Encuentro</option>
+        <option value="Broaster - Alita">Broaster - Alita</option>
+        <option value="Salchipapa">Salchipapa</option>
+        <option value="Pollo a la Plancha">Pollo a la Plancha</option>
+        <option value="Mollejitas">Mollejitas</option>
+        <option value="Caldo de Gallina">Caldo de Gallina</option>
+        <option value="Hamburguesa">Hamburguesa</option>
+      </select>
+
+      <div id="cremasDiv" style="display:none;">
+        <label>Cremas:</label>
+        <div class="checkbox-group" id="cremasOpciones"></div>
+      </div>
+
+      <div id="caldoDiv" style="display:none;">
+        <label>Para el Caldo:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="Cebolla China"> Cebolla China</label>
+          <label><input type="checkbox" value="Canchita"> Canchita</label>
+          <label><input type="checkbox" value="Huevo"> Huevo</label>
+        </div>
+      </div>
+
+      <button type="submit">Enviar Pedido</button>
+    </form>
+  </div>
+
+  <footer>
+    <p>© 2025 La Esquina del Sabor - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+```
